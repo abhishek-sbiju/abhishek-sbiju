@@ -24,11 +24,11 @@ My work includes restaurant websites and digital menus, algorithm visualisations
 ### Versor
 **Restaurant websites & digital menus**
 
-Websites and menus that restaurant owners can update themselves. My work spans the customer experience, menu data and owner controls.
+Websites and QR menus for restaurants and cafés: 7 paying clients, 13 live builds. Owners edit a Google Sheet and every surface updates. The shared parser under every site is public, with 54 tests.
 
 **TypeScript · Next.js · Firebase**
 
-[Project overview](https://github.com/abhishek-sbiju/project-showcase/tree/main/projects/Versor) · [Website collection](https://github.com/abhishek-sbiju/project-showcase/tree/main/demos)
+[versor-menu-core](https://github.com/abhishek-sbiju/versor-menu-core) · [versor.in](https://versor.in) · [Website collection](https://github.com/abhishek-sbiju/project-showcase/tree/main/demos)
 
 </td>
 <td width="50%" valign="top">
@@ -36,11 +36,11 @@ Websites and menus that restaurant owners can update themselves. My work spans t
 ### Invariant
 **Interactive learning & correctness checks**
 
-Step-by-step algorithm study decks, backed by build tools that check content and independently verify answers.
+37 algorithm decks where every animation step is tied to the line of code it runs, plus checks that read the built pages and stop a wrong deck from shipping. One full deck builds from the public repo in one command.
 
 **JavaScript · Python · Playwright**
 
-[Explore Invariant](https://www.invariant.org.in/) · [Read the build code](https://github.com/abhishek-sbiju/invariant-build)
+[Explore Invariant](https://www.invariant.org.in/) · [Read the code](https://github.com/abhishek-sbiju/invariant)
 
 </td>
 </tr>
